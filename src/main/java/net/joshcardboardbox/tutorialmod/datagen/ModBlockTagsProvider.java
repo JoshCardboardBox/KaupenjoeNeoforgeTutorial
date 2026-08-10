@@ -46,6 +46,7 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.AZURITE_FENCE.get())
                 .add(ModBlocks.AZURITE_FENCE_GATE.get())
                 .add(ModBlocks.AZURITE_WALL.get())
+                .add(ModBlocks.AZURITE_LAMP.get())
                 ;
 
         tag(BlockTags.NEEDS_IRON_TOOL)
@@ -103,6 +104,16 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
         tag(ModTags.Blocks.METAL_DETECTABLES)
                 .addTag(Tags.Blocks.ORES)
                 ;
+
+        tag(ModTags.Blocks.NEEDS_AZURITE_TOOL)
+                .add(ModBlocks.MAGIC_BLOCK.get())
+                .addTag(BlockTags.NEEDS_IRON_TOOL)
+        ;
+        tag(ModTags.Blocks.INCORRECT_FOR_AZURITE_TOOL)
+                //.addTag(BlockTags.INCORRECT_FOR_IRON_TOOL)
+                //.remove(ModTags.Blocks.NEEDS_AZURITE_TOOL)
+                .addTag(BlockTags.NEEDS_DIAMOND_TOOL)
+        ;
 
     }
 }

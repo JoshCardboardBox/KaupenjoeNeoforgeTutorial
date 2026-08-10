@@ -30,10 +30,24 @@ public class ModCreativeModeTabs {
                 .displayItems((itemDisplayParameters, output) -> {
                     output.accept(ModItems.AZURITE);
                     output.accept(ModItems.RAW_AZURITE);
+                    output.accept(ModItems.AZURITE_SWORD);
+                    output.accept(ModItems.AZURITE_PICKAXE);
+                    output.accept(ModItems.AZURITE_SHOVEL);
+                    output.accept(ModItems.AZURITE_AXE);
+                    output.accept(ModItems.AZURITE_HOE);
+                    output.accept(ModItems.AZURITE_SPEAR);
+                    output.accept(ModItems.AZURITE_HELMET);
+                    output.accept(ModItems.AZURITE_CHESTPLATE);
+                    output.accept(ModItems.AZURITE_LEGGINGS);
+                    output.accept(ModItems.AZURITE_BOOTS);
+                    output.accept(ModItems.AZURITE_HORSE_ARMOR);
+
                     output.accept(ModItems.METAL_DETECTOR);
                     output.accept(ModItems.ONION);
                     output.accept(ModItems.END_FIRE_STARTER);
                     output.accept(ModItems.TEXTURELESS_SWORD);
+
+                    output.accept(Items.DIAMOND); //test
                 })
                 .build());
 
@@ -52,6 +66,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.AZURITE_WALL);
                         output.accept(ModBlocks.AZURITE_DOOR);
                         output.accept(ModBlocks.AZURITE_TRAPDOOR);
+
                         output.accept(ModBlocks.RAW_AZURITE_BLOCK);
                         output.accept(ModBlocks.RAW_AZURITE_SLAB);
                         output.accept(ModBlocks.RAW_AZURITE_STAIRS);
@@ -62,14 +77,16 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.RAW_AZURITE_WALL);
                         output.accept(ModBlocks.RAW_AZURITE_DOOR);
                         output.accept(ModBlocks.RAW_AZURITE_TRAPDOOR);
+
                         output.accept(ModBlocks.AZURITE_ORE);
                         output.accept(ModBlocks.AZURITE_DEEPSLATE_ORE);
                         output.accept(ModBlocks.AZURITE_NETHER_ORE);
                         output.accept(ModBlocks.AZURITE_END_ORE);
+
+                        output.accept(ModBlocks.AZURITE_LAMP);
                         output.accept(ModBlocks.MAGIC_BLOCK);
                         output.accept(ModBlocks.MAGIC_SLAB);
                         output.accept(Blocks.TUFF.asItem()); //TEST
-                        output.accept(Items.DIAMOND); //test
                     })
                     .build());
 

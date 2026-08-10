@@ -1,6 +1,7 @@
 package net.joshcardboardbox.tutorialmod.block;
 
 import net.joshcardboardbox.tutorialmod.TutorialMod;
+import net.joshcardboardbox.tutorialmod.block.custom.AzuriteLampBlock;
 import net.joshcardboardbox.tutorialmod.block.custom.MagicBlock;
 import net.joshcardboardbox.tutorialmod.item.ModItems;
 import net.minecraft.network.chat.Component;
@@ -147,6 +148,14 @@ public class ModBlocks {
             registerBlock("azurite_end_ore", properties -> new DropExperienceBlock(UniformInt.of(3, 5), properties
                     .strength(3.5f).requiresCorrectToolForDrops().sound(SoundType.CALCITE)
             ));
+
+
+    //AZURITE CUSTOM ITEMS
+    public static final DeferredBlock<Block> AZURITE_LAMP = registerBlock("azurite_lamp", properties -> new AzuriteLampBlock(
+            properties.strength(2f).lightLevel(state -> (state.getValue(AzuriteLampBlock.LIT) ? 15 : 0))
+            ));
+
+
 
     //CUSTOM BLOCKS
     public static final DeferredBlock<Block> MAGIC_BLOCK =

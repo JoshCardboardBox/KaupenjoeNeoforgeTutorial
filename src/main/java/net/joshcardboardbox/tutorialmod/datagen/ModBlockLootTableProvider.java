@@ -30,7 +30,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
 
     @Override
     protected void generate() {
-        //AZURITES
+        // GROUP - AZURITE
         dropSelf(ModBlocks.AZURITE_BLOCK.get());
         add(ModBlocks.AZURITE_SLAB.get(), this::createSlabItemTable);
         dropSelf(ModBlocks.AZURITE_STAIRS.get());
@@ -60,6 +60,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         //OTHER
         dropSelf(ModBlocks.MAGIC_BLOCK.get());
         dropSelf(ModBlocks.MAGIC_SLAB.get());
+        dropSelf(ModBlocks.AZURITE_LAMP.get());
     }
 
     protected LootTable.Builder createMultipleOreDrops(Block block, Item item, float minDrop, float maxDrop) {
