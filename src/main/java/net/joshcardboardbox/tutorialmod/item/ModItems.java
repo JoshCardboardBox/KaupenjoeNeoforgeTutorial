@@ -1,6 +1,7 @@
 package net.joshcardboardbox.tutorialmod.item;
 
 import net.joshcardboardbox.tutorialmod.TutorialMod;
+import net.joshcardboardbox.tutorialmod.item.custom.DataTabletItem;
 import net.joshcardboardbox.tutorialmod.item.food.ModFoods;
 import net.joshcardboardbox.tutorialmod.item.custom.MetalDetectorItem;
 import net.minecraft.network.chat.Component;
@@ -14,7 +15,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import java.util.function.Consumer;
 
 public class ModItems {
-    public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(TutorialMod.MODID);
+    public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(TutorialMod.MOD_ID);
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
@@ -70,11 +71,14 @@ public class ModItems {
 
 
     //fuels
-    public static final DeferredItem<Item> END_FIRE_STARTER = ITEMS.registerItem("end_fire_starter",
-            properties -> new Item(properties.stacksTo(32))); //Item::new if no properties
+    public static final DeferredItem<Item> END_FIRE_STARTER = ITEMS.registerItem(
+            "end_fire_starter",
+            properties -> new Item(properties.stacksTo(32))
+    ); //Item::new if no properties
 
     //note, unfortunately this needs an actual texture, else error w/ data gen
-    public static final DeferredItem<Item> TEXTURELESS_SWORD = ITEMS.registerItem("textureless_sword",
+    public static final DeferredItem<Item> TEXTURELESS_SWORD = ITEMS.registerItem(
+            "textureless_sword",
             properties -> new Item(properties.axe(ToolMaterial.WOOD, 4.758f, -2.3f)
                     .rarity(Rarity.EPIC))
             {
@@ -91,6 +95,9 @@ public class ModItems {
     public static final DeferredItem<Item> METAL_DETECTOR =
             ITEMS.registerItem("metal_detector",
                     properties -> new MetalDetectorItem(properties.durability(64)));
+    public static final DeferredItem<Item> DATA_TABLET =
+            ITEMS.registerItem("data_tablet",
+                    properties -> new DataTabletItem(properties.stacksTo(1)));
 
     /* END OF CUSTOM ITEMS */
 }

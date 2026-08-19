@@ -20,13 +20,13 @@ import java.util.function.Supplier;
 
 public class ModCreativeModeTabs {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS =
-            DeferredRegister.create(Registries.CREATIVE_MODE_TAB, TutorialMod.MODID);
+            DeferredRegister.create(Registries.CREATIVE_MODE_TAB, TutorialMod.MOD_ID);
 
     public static final Supplier<CreativeModeTab> AZURITE_ITEMS_TAB = CREATIVE_MODE_TABS.register("azurite_items_tab",
         () -> CreativeModeTab.builder()
                 .icon(()->new ItemStack(ModItems.AZURITE.get()))
                 .title(Component.translatable("creativetab.tutorialmod.azurite_items"))
-                .withTabsAfter(Identifier.fromNamespaceAndPath(TutorialMod.MODID, "azurite_blocks_tab"))
+                .withTabsAfter(Identifier.fromNamespaceAndPath(TutorialMod.MOD_ID, "azurite_blocks_tab"))
                 .displayItems((itemDisplayParameters, output) -> {
                     output.accept(ModItems.AZURITE);
                     output.accept(ModItems.RAW_AZURITE);
@@ -43,6 +43,7 @@ public class ModCreativeModeTabs {
                     output.accept(ModItems.AZURITE_HORSE_ARMOR);
 
                     output.accept(ModItems.METAL_DETECTOR);
+                    output.accept(ModItems.DATA_TABLET);
                     output.accept(ModItems.ONION);
                     output.accept(ModItems.END_FIRE_STARTER);
                     output.accept(ModItems.TEXTURELESS_SWORD);
@@ -70,13 +71,13 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.RAW_AZURITE_BLOCK);
                         output.accept(ModBlocks.RAW_AZURITE_SLAB);
                         output.accept(ModBlocks.RAW_AZURITE_STAIRS);
-                        output.accept(ModBlocks.RAW_AZURITE_PRESSURE_PLATE);
+                        /*output.accept(ModBlocks.RAW_AZURITE_PRESSURE_PLATE);
                         output.accept(ModBlocks.RAW_AZURITE_BUTTON);
                         output.accept(ModBlocks.RAW_AZURITE_FENCE);
                         output.accept(ModBlocks.RAW_AZURITE_FENCE_GATE);
                         output.accept(ModBlocks.RAW_AZURITE_WALL);
                         output.accept(ModBlocks.RAW_AZURITE_DOOR);
-                        output.accept(ModBlocks.RAW_AZURITE_TRAPDOOR);
+                        output.accept(ModBlocks.RAW_AZURITE_TRAPDOOR);*/
 
                         output.accept(ModBlocks.AZURITE_ORE);
                         output.accept(ModBlocks.AZURITE_DEEPSLATE_ORE);

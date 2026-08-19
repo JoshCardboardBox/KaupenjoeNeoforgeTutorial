@@ -16,7 +16,7 @@ import java.util.Map;
 public class ModArmorMaterials {
     public static final ResourceKey<? extends Registry<EquipmentAsset>> ROOT_ID = ResourceKey.createRegistryKey(Identifier.withDefaultNamespace("equipment_asset"));
 
-    public static final ResourceKey<EquipmentAsset> AZURITE_KEY = ResourceKey.create(ROOT_ID, Identifier.fromNamespaceAndPath(TutorialMod.MODID, "azurite"));
+    public static final ResourceKey<EquipmentAsset> AZURITE_KEY = ResourceKey.create(ROOT_ID, Identifier.fromNamespaceAndPath(TutorialMod.MOD_ID, "azurite"));
 
     public static final ArmorMaterial AZURITE = new ArmorMaterial(1200, makeDefense(7, 10, 14, 7, 11), 15, SoundEvents.ARMOR_EQUIP_DIAMOND, 10f, 0.1f, ModTags.Items.AZURITE_REPAIRABLE, AZURITE_KEY);
 

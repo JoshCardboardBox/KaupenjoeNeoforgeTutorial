@@ -12,7 +12,7 @@ import net.neoforged.neoforge.data.event.GatherDataEvent;
 import java.util.Collections;
 import java.util.List;
 
-@EventBusSubscriber(modid = TutorialMod.MODID)
+@EventBusSubscriber(modid = TutorialMod.MOD_ID)
 public class TutorialModDataGen {
     @SubscribeEvent
     public static void gatherClientData(GatherDataEvent.Client event)
@@ -22,8 +22,8 @@ public class TutorialModDataGen {
         var lookupProvider = event.getLookupProvider();
 
         generator.addProvider(true, new ModModelProvider(packOutput));
-        generator.addProvider(true, new ModItemTagsProvider(packOutput, lookupProvider, TutorialMod.MODID));
-        generator.addProvider(true, new ModBlockTagsProvider(packOutput, lookupProvider, TutorialMod.MODID));
+        generator.addProvider(true, new ModItemTagsProvider(packOutput, lookupProvider, TutorialMod.MOD_ID));
+        generator.addProvider(true, new ModBlockTagsProvider(packOutput, lookupProvider, TutorialMod.MOD_ID));
         generator.addProvider(true, new LootTableProvider(packOutput, Collections.emptySet(),
                 List.of(new LootTableProvider.SubProviderEntry(ModBlockLootTableProvider::new, LootContextParamSets.BLOCK)), lookupProvider));
         generator.addProvider(true, new ModRecipeProvider.Runner(packOutput, lookupProvider));

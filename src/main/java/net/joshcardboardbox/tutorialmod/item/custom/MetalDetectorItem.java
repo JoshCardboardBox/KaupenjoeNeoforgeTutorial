@@ -1,6 +1,8 @@
 package net.joshcardboardbox.tutorialmod.item.custom;
 
 import net.joshcardboardbox.tutorialmod.block.ModBlocks;
+import net.joshcardboardbox.tutorialmod.data.ModDataComponents;
+import net.joshcardboardbox.tutorialmod.item.ModItems;
 import net.joshcardboardbox.tutorialmod.tags.ModTags;
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.BlockPos;
@@ -73,6 +75,8 @@ public class MetalDetectorItem extends Item {
                     // spawn particles (server)
                     spawnFoundParticles(level, positionClicked, blockState);
 
+                    addDataToDataTablet(player, positionClicked.below());
+
                     break;
                 }
 
@@ -85,6 +89,18 @@ public class MetalDetectorItem extends Item {
         }
 
         return InteractionResult.SUCCESS;
+    }
+
+    private void addDataToDataTablet(Player player, BlockPos pos) {
+        //never will overwrite data tablet w/ existing data
+        int slotIndex = player.getInventory().findSlotMatchingItem(new ItemStack(ModItems.DATA_TABLET.get()));
+
+        //if not found, get out.
+        if (slotIndex == -1)
+            return;
+
+        ItemStack dataTablet = player.getInventory().getItem(slotIndex);
+        dataTablet.set(ModDataComponents.COORDINATES, pos);
     }
 
     private void spawnFoundParticles(Level level, BlockPos positionClicked, BlockState blockState) {

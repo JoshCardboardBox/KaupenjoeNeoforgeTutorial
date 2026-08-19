@@ -1,6 +1,5 @@
 package net.joshcardboardbox.tutorialmod.datagen;
 
-import com.mojang.serialization.Codec;
 import net.joshcardboardbox.tutorialmod.TutorialMod;
 import net.joshcardboardbox.tutorialmod.item.ModArmorMaterials;
 import net.minecraft.client.resources.model.EquipmentClientInfo;
@@ -13,7 +12,6 @@ import net.minecraft.world.item.equipment.EquipmentAsset;
 
 import java.util.HashMap;
 import java.util.Map;
-import java.util.Objects;
 import java.util.concurrent.CompletableFuture;
 import java.util.function.BiConsumer;
 
@@ -29,8 +27,8 @@ public class ModEquipmentAssetProvider implements DataProvider {
 
     private static void bootstrap(BiConsumer<ResourceKey<EquipmentAsset>, EquipmentClientInfo> output) {
         output.accept(ModArmorMaterials.AZURITE_KEY, EquipmentClientInfo.builder()
-                        .addHumanoidLayers(Identifier.fromNamespaceAndPath(TutorialMod.MODID, "azurite"), false)
-                        .addLayers(EquipmentClientInfo.LayerType.HORSE_BODY, new EquipmentClientInfo.Layer(Identifier.fromNamespaceAndPath(TutorialMod.MODID, "azurite")))
+                        .addHumanoidLayers(Identifier.fromNamespaceAndPath(TutorialMod.MOD_ID, "azurite"), false)
+                        .addLayers(EquipmentClientInfo.LayerType.HORSE_BODY, new EquipmentClientInfo.Layer(Identifier.fromNamespaceAndPath(TutorialMod.MOD_ID, "azurite")))
                 .build());
     }
 

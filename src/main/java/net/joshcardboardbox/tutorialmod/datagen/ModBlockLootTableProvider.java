@@ -44,13 +44,13 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.RAW_AZURITE_BLOCK.get());
         add(ModBlocks.RAW_AZURITE_SLAB.get(), this::createSlabItemTable);
         dropSelf(ModBlocks.RAW_AZURITE_STAIRS.get());
-        dropSelf(ModBlocks.RAW_AZURITE_PRESSURE_PLATE.get());
+        /*dropSelf(ModBlocks.RAW_AZURITE_PRESSURE_PLATE.get());
         dropSelf(ModBlocks.RAW_AZURITE_BUTTON.get());
         dropSelf(ModBlocks.RAW_AZURITE_FENCE.get());
         dropSelf(ModBlocks.RAW_AZURITE_FENCE_GATE.get());
         dropSelf(ModBlocks.RAW_AZURITE_WALL.get());
         add(ModBlocks.RAW_AZURITE_DOOR.get(), this::createDoorTable);
-        dropSelf(ModBlocks.RAW_AZURITE_TRAPDOOR.get());
+        dropSelf(ModBlocks.RAW_AZURITE_TRAPDOOR.get());*/
 
         add(ModBlocks.AZURITE_ORE.get(), createOreDrop(ModBlocks.AZURITE_BLOCK.get(), ModItems.RAW_AZURITE.get()));
         add(ModBlocks.AZURITE_DEEPSLATE_ORE.get(), createOreDrop(ModBlocks.AZURITE_DEEPSLATE_ORE.get(), ModItems.RAW_AZURITE.get()));

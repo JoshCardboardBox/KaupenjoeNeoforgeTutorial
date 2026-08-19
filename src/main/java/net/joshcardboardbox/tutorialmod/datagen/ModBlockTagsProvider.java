@@ -72,31 +72,31 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
         ;
         tag(BlockTags.PRESSURE_PLATES)
                 .add(ModBlocks.AZURITE_PRESSURE_PLATE.get())
-                .add(ModBlocks.RAW_AZURITE_PRESSURE_PLATE.get())
+                //.add(ModBlocks.RAW_AZURITE_PRESSURE_PLATE.get())
         ;
         tag(BlockTags.BUTTONS)
                 .add(ModBlocks.AZURITE_BUTTON.get())
-                .add(ModBlocks.RAW_AZURITE_BUTTON.get())
+                //.add(ModBlocks.RAW_AZURITE_BUTTON.get())
         ;
         tag(BlockTags.FENCES)
                 .add(ModBlocks.AZURITE_FENCE.get())
-                .add(ModBlocks.RAW_AZURITE_FENCE.get())
+                //.add(ModBlocks.RAW_AZURITE_FENCE.get())
         ;
         tag(BlockTags.FENCE_GATES)
                 .add(ModBlocks.AZURITE_FENCE_GATE.get())
-                .add(ModBlocks.RAW_AZURITE_FENCE_GATE.get())
+                //.add(ModBlocks.RAW_AZURITE_FENCE_GATE.get())
         ;
         tag(BlockTags.WALLS)
                 .add(ModBlocks.AZURITE_WALL.get())
-                .add(ModBlocks.RAW_AZURITE_WALL.get())
+                //.add(ModBlocks.RAW_AZURITE_WALL.get())
         ;
         tag(BlockTags.DOORS)
                 .add(ModBlocks.AZURITE_DOOR.get())
-                .add(ModBlocks.RAW_AZURITE_DOOR.get())
+                //.add(ModBlocks.RAW_AZURITE_DOOR.get())
         ;
         tag(BlockTags.TRAPDOORS)
                 .add(ModBlocks.AZURITE_TRAPDOOR.get())
-                .add(ModBlocks.RAW_AZURITE_TRAPDOOR.get())
+                //.add(ModBlocks.RAW_AZURITE_TRAPDOOR.get())
         ;
 
 

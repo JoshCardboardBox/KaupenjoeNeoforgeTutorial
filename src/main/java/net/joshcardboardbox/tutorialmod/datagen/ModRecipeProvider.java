@@ -30,7 +30,7 @@ public class ModRecipeProvider extends RecipeProvider {
                                                                 float experience, int cookingTime, String group, String fromDesc) {
         for(ItemLike itemlike : smeltables) {
             SimpleCookingRecipeBuilder.generic(Ingredient.of(itemlike), craftingCategory, cookingCategory, result, experience, cookingTime, factory).group(group).unlockedBy(getHasName(itemlike), has(itemlike))
-                    .save(output, TutorialMod.MODID + ":" + getItemName(result) + fromDesc + "_" + getItemName(itemlike));
+                    .save(output, TutorialMod.MOD_ID + ":" + getItemName(result) + fromDesc + "_" + getItemName(itemlike));
         }
     }
 
@@ -88,8 +88,8 @@ public class ModRecipeProvider extends RecipeProvider {
 
         //doesn't work bc puts it under data.minecraft.recipe
         //nineBlockStorageRecipes(RecipeCategory.MISC, ModItems.AZURITE, RecipeCategory.BUILDING_BLOCKS, ModBlocks.AZURITE_BLOCK,
-        //        getSimpleRecipeName(ModBlocks.AZURITE_BLOCK), TutorialMod.MODID+":"+getSimpleRecipeName(ModBlocks.AZURITE_BLOCK),
-        //        getSimpleRecipeName(ModItems.AZURITE), TutorialMod.MODID+":"+getSimpleRecipeName(ModItems.AZURITE));
+        //        getSimpleRecipeName(ModBlocks.AZURITE_BLOCK), TutorialMod.MOD_ID+":"+getSimpleRecipeName(ModBlocks.AZURITE_BLOCK),
+        //        getSimpleRecipeName(ModItems.AZURITE), TutorialMod.MOD_ID+":"+getSimpleRecipeName(ModItems.AZURITE));
 
         List<ItemLike> AZURITE_SMELTABLES = List.of(ModItems.RAW_AZURITE,
                 ModBlocks.AZURITE_ORE, ModBlocks.AZURITE_NETHER_ORE, ModBlocks.AZURITE_END_ORE);
@@ -121,7 +121,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .requires(Items.BLAZE_POWDER)
                 .requires(Items.BLAZE_POWDER)
                 .unlockedBy(getHasName(ModBlocks.RAW_AZURITE_BLOCK.get()), has(ModBlocks.RAW_AZURITE_BLOCK))
-                .group("azurite").save(output, TutorialMod.MODID+":azurite_from_blaze_powder");
+                .group("azurite").save(output, TutorialMod.MOD_ID +":azurite_from_blaze_powder");
 
         slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.AZURITE_SLAB.get(), ModItems.AZURITE.get());
         stairBuilder(ModBlocks.AZURITE_STAIRS.get(), Ingredient.of(ModItems.AZURITE))
@@ -166,7 +166,7 @@ public class ModRecipeProvider extends RecipeProvider {
         stairBuilder(ModBlocks.RAW_AZURITE_STAIRS.get(), Ingredient.of(ModItems.RAW_AZURITE))
                 .unlockedBy(getHasName(ModItems.RAW_AZURITE.get()), has(ModItems.RAW_AZURITE))
                 .save(output);
-        pressurePlate(ModBlocks.RAW_AZURITE_PRESSURE_PLATE, ModItems.RAW_AZURITE.get());
+        /*pressurePlate(ModBlocks.RAW_AZURITE_PRESSURE_PLATE, ModItems.RAW_AZURITE.get());
         buttonBuilder(ModBlocks.RAW_AZURITE_BUTTON, Ingredient.of(ModItems.RAW_AZURITE.get()))
                 .unlockedBy(getHasName(ModItems.RAW_AZURITE.get()), has(ModItems.RAW_AZURITE))
                 .group("raw_azurite"). save(output);
@@ -178,14 +178,14 @@ public class ModRecipeProvider extends RecipeProvider {
                 .group("raw_azurite"). save(output);
         wallBuilder(RecipeCategory.BUILDING_BLOCKS, ModBlocks.RAW_AZURITE_WALL, Ingredient.of(ModBlocks.RAW_AZURITE_BLOCK.get()))
                 .unlockedBy(getHasName(ModBlocks.RAW_AZURITE_BLOCK.get()), has(ModBlocks.RAW_AZURITE_BLOCK))
-                .group("raw_azurite"). save(output);
+                .group("raw_azurite"). save(output);*/
         //generateForEnabledBlockFamilies();
-        doorBuilder(ModBlocks.RAW_AZURITE_DOOR, Ingredient.of(ModItems.RAW_AZURITE.get()))
+        /*doorBuilder(ModBlocks.RAW_AZURITE_DOOR, Ingredient.of(ModItems.RAW_AZURITE.get()))
                 .unlockedBy(getHasName(ModItems.RAW_AZURITE.get()), has(ModItems.RAW_AZURITE))
                 .group("raw_azurite"). save(output);;
         trapdoorBuilder(ModBlocks.RAW_AZURITE_TRAPDOOR, Ingredient.of(ModItems.RAW_AZURITE.get()))
                 .unlockedBy(getHasName(ModItems.RAW_AZURITE.get()), has(ModItems.RAW_AZURITE))
-                .group("raw_azurite"). save(output);;
+                .group("raw_azurite"). save(output);;*/
 
 
         shaped(RecipeCategory.TOOLS, ModItems.AZURITE_PICKAXE.get())
